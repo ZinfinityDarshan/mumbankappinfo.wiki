@@ -1,0 +1,23 @@
+Hi 
+
+Basic Info -
+firebase project name - mumbankdb
+firebase app name - mumbankapp
+firebase login creds - 
+
+      username - mum.zinfinity@gmail.com
+      password - MumZinfinity@2019
+Angular project - firebase connect creds -
+{{{
+const firebaseConfig = {
+  apiKey: "AIzaSyB10_8Mf1QQ4I_4-42Z103gHeUDQYKXq4w",
+  authDomain: "mumbankdb.firebaseapp.com",
+  databaseURL: "https://mumbankdb.firebaseio.com",
+  projectId: "mumbankdb",
+  storageBucket: "mumbankdb.appspot.com",
+  messagingSenderId: "112197627362",
+  appId: "1:112197627362:web:d92c5feaaa0673d187ddbb",
+  measurementId: "G-QY4VCQ45D6"
+};
+}}}
+
