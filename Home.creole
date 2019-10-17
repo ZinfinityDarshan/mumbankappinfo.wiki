@@ -7,6 +7,10 @@ firebase login creds -
 
       username - mum.zinfinity@gmail.com
       password - MumZinfinity@2019
+
+MongoDB test env cred -
+        email - mum.zinfinity@gmail.com
+        pass - selector@2019
 Angular project - firebase connect creds -
 {{{
 const firebaseConfig = {
